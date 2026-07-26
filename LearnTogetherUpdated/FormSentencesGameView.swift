@@ -206,7 +206,7 @@ struct FormSentencesGameView: View {
     private func prepareCurrentQuestion() {
         guard let q = currentQuestion else { return }
         placed = []
-        bank = q.phrases
+        bank = q.phrases.shuffled()
         isCorrect = nil
         shake = false
     }

@@ -45,7 +45,7 @@ struct SecondMenuView: View {
 
                 // Two big circular options
                 HStack(spacing: 60) {
-                    MenuOption(icon: "pencil.and.outline", title: "Form sentences") {
+                    MenuOption(icon: "pencil.and.outline", title: "Build the sentence") {
                         showFormSentencesMenu = true
                     }
                     MenuOption(icon: "person.2.wave.2.fill", title: "Learn tenses & sentences") {
