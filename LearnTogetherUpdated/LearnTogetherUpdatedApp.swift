@@ -25,7 +25,7 @@ struct LearnTogetherUpdatedApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainMenuView()
         }
         .modelContainer(sharedModelContainer)
     }
