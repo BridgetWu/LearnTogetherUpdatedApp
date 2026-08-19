@@ -6,8 +6,10 @@ struct FormSentencesGameView: View {
     @Environment(\.dismiss) private var dismiss
     @StateObject private var dnd = DragContext()
 
+    // Parameter for tense mode
+    let tenseMode: TenseMode
+
     // Game state
-    @State private var questions: [SentenceQuestion] = SentenceGameLoader.loadQuestions(from: .presentSimple)
     @State private var currentIndex: Int = 0
     @State private var placed: [SentenceItem] = []          // Items in target area (order matters)
     @State private var bank: [SentenceItem] = []            // Items remaining in bank
@@ -16,6 +18,11 @@ struct FormSentencesGameView: View {
 
     // Layout
     private let chipHeight: CGFloat = 40
+
+    // Computed property for questions based on tenseMode parameter
+    private var questions: [SentenceQuestion] {
+        SentenceGameLoader.loadQuestions(from:packForTenseMode(tenseMode))
+    }
 
     var body: some View {
         NavigationStack {
@@ -29,7 +36,7 @@ struct FormSentencesGameView: View {
                 VStack(spacing: 16) {
                     topBar
 
-                    if let imageName = currentQuestion?.imageName ?? currentModeImageName {
+                    if let imageName = currentQuestion?.imageName {
                         Image(imageName)
                             .resizable()
                             .scaledToFit()
@@ -66,7 +73,30 @@ struct FormSentencesGameView: View {
         guard questions.indices.contains(currentIndex) else { return nil }
         return questions[currentIndex]
     }
+    
+    // Map TenseMode to corresponding SentencePack
+    private func packForTenseMode(_ tenseMode: TenseMode) -> SentencePack {
+        switch tenseMode {
+        case .presentSimple:
+            return .presentSimple
+        case .pastSimple:
+            return .pastSimple
+        case .futureSimple:
+            return .futureSimple
+        case .presentContinuous:
+            return .presentContinuous
+        case .pastContinuous:
+            return .pastContinuous
+        case .futureContinuous:
+            return .futureContinuous
+        case .presentPerfect:
+            return .presentPerfect  // fallback, replace with .presentPerfect if exists
+        case .pastPerfect:
+            return .pastPerfect  // fallback, replace with .pastPerfect if exists
+        }
+    }
 
+    /*
     // Fallback image mapping based on some words as a heuristic
     private var currentModeImageName: String? {
         guard let q = currentQuestion else { return nil }
@@ -82,6 +112,7 @@ struct FormSentencesGameView: View {
         if s.contains("cashier") { return "cashier-and-a-line" }
         return nil
     }
+     */
 
     private var topBar: some View {
         HStack {
@@ -451,6 +482,6 @@ private struct Shake: GeometryEffect {
 }
 
 #Preview (traits: .landscapeLeft) {
-    FormSentencesGameView()
+    FormSentencesGameView(tenseMode: .presentSimple)
 }
 

@@ -6,7 +6,7 @@ import SwiftUI
 struct SecondMenuView: View {
     var onClose: (() -> Void)?
     @State private var showFormSentencesMenu = false
-    @State private var showFormSentencesGame = false
+    @State private var selectedTenseMode: TenseMode? = nil
 
     var body: some View {
         ZStack {
@@ -57,16 +57,19 @@ struct SecondMenuView: View {
                 Spacer(minLength: 0)
             }
         }
+        // Use this to dynamically load all the tenses from txt files
         .sheet(isPresented: $showFormSentencesMenu) {
             FormSentencesMenuView(onClose: { showFormSentencesMenu = false }, onPlay: { mode in
                 showFormSentencesMenu = false
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
-                    showFormSentencesGame = true
+                    // Save the selected mode here instead of toggling a boolean
+                    selectedTenseMode = mode
                 }
             })
         }
-        .fullScreenCover(isPresented: $showFormSentencesGame) {
-            FormSentencesGameView()
+        .fullScreenCover(item: $selectedTenseMode) { mode in
+            // Dynamically pass the selected mode to the game view
+            FormSentencesGameView(tenseMode: mode)
         }
     }
 }

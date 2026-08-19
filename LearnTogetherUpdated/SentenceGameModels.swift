@@ -13,14 +13,39 @@ struct SentenceQuestion: Identifiable, Hashable {
     var targetSentence: String { phrases.map { $0.text }.joined(separator: " ") }
 }
 
+// Assuming TenseMode is defined somewhere else in your codebase
 enum SentencePack: String {
     case presentSimple = "PresentSimple"
+    case presentContinuous = "PresentContinuous"
+    case presentPerfect = "PresentPerfect"
+    case pastSimple = "PastSimple"
+    case pastPerfect = "PastPerfect"
+    case pastContinuous = "PastContinuous"
+    case futureSimple = "FutureSimple"
+    case futureContinuous = "FutureContinuous"
 
+    /// Returns the correct filename for the bundle lookup for each tense.
     var fileName: String { rawValue + ".txt" }
+
+    /// Maps a TenseMode to the corresponding SentencePack.
+    static func from(tenseMode: TenseMode) -> SentencePack {
+        switch tenseMode {
+        case .presentSimple: return .presentSimple
+        case .presentContinuous: return .presentContinuous
+        case .presentPerfect: return .presentPerfect
+        case .pastSimple: return .pastSimple
+        case .pastPerfect: return .pastPerfect
+        case .pastContinuous: return .pastContinuous
+        case .futureSimple: return .futureSimple
+        case .futureContinuous: return .futureContinuous
+        }
+    }
 }
 
 enum SentenceGameLoader {
     static func loadQuestions(from pack: SentencePack) -> [SentenceQuestion] {
+        print("Loading \(pack.fileName)" )
+        
         guard let url = Bundle.main.url(forResource: pack.rawValue, withExtension: "txt") else {
             print("Sentence file not found: \(pack.fileName)")
             return []

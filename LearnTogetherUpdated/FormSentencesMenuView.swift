@@ -1,6 +1,6 @@
 import SwiftUI
 
-enum TenseMode: String, CaseIterable, Identifiable {
+enum TenseMode: String, CaseIterable, Identifiable, Equatable {
     case presentSimple
     case presentContinuous
     case presentPerfect
@@ -41,7 +41,7 @@ enum TenseMode: String, CaseIterable, Identifiable {
 
 struct FormSentencesMenuView: View {
     @State private var selectionIndex: Int = 0
-    @State private var showGame: Bool = false
+    @State private var currentTenseMode: TenseMode? = nil
 
     var onClose: (() -> Void)?
     var onPlay: ((TenseMode) -> Void)?
@@ -113,7 +113,7 @@ struct FormSentencesMenuView: View {
                             if let onPlay = onPlay {
                                 onPlay(currentMode)
                             } else {
-                                showGame = true
+                                currentTenseMode = currentMode
                             }
                         } label: {
                             Text("PLAY")
@@ -160,9 +160,10 @@ struct FormSentencesMenuView: View {
             }
             .padding(.top, 20)
         }
-        .sheet(isPresented: $showGame) {
-            FormSentencesGameView()
+        .sheet(item: $currentTenseMode) { mode in
+            FormSentencesGameView(tenseMode: mode)
                 .environmentObject(DragContext())
+                .animation(nil)
         }
     }
 }
