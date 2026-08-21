@@ -1,10 +1,10 @@
-She picked some oranges.
-The pilot drove a helicopter.
-He rowed a boat.
-He drank milk.
-I ate some pancakes with maple syrup.
-She washed a car.
-I cooked an egg.
-I drew a treasure map.
-She made me a birthday cake.
-They washed their clothes.
+She picked some oranges.|picking-oranges
+The pilot drove a plane.|driving-plane
+He rowed a boat.|rowing-boat
+He drank milk.|boy-drinking-milk
+I ate some pancakes with maple syrup.|eating-pancake
+She washed a car.|washing-car
+I cooked an egg.|fried-egg
+I drew a treasure map.|treasure-map
+She made me a birthday cake.|cake
+They washed their clothes.|washing-clothes

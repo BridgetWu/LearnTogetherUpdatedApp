@@ -1,10 +1,10 @@
-It was snowing yesterday.
-The boy was sleeping last night.
-The girl was reading for the past hour.
-He was driving down the road.
-She was scuba diving under the sea.
-My brother was playing video games using a controller.
-She was riding her bike in the park yesterday.
-They were building a sandcastle at the beach all afternoon.
-We were roasting marshmallows over the fire.
-My cat was lying beside me while I read.
+It was snowing yesterday.|snowing
+The boy was sleeping last night.|boy-sleeping
+The girl was reading for the past hour.|girl-reading
+He was driving down the road.|driving
+She was scuba diving under the sea.|girl-scooba-diving
+My brother was playing video games using a controller.|boy-playing-video-games
+She was riding her bike in the park yesterday.|girl-riding-bike
+They were building a sandcastle at the beach all afternoon.|building-sandcastle
+We were roasting marshmallows over the fire.|roasting-marshmallows
+My cat was lying beside me while I read.|reading-with-cat

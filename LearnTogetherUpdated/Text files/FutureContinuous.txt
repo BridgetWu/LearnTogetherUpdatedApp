@@ -1,10 +1,10 @@
-I will be helping my mom for dinner.
-They will be asking the teacher questions.
-I will be playing with toys in my room tomorrow.
-We will be having cake for my birthday.
-She will be swimming in the pool every day in the summer.
-She will be eating her favorite ice cream today.
-We will be watching fireworks in the sky during the holidays.
-The sun will be shining brightly in the sky.
-We will be celebrating Christmas with presents!
-We will be skiing down the snowy slopes next winter.
+I will be helping my mom for dinner.|helping-with-dinner
+They will be asking the teacher questions.|asking-questions
+We will be playing with toys in my room tomorrow.|playing-with-toys
+I will be having cake for my birthday.|cake
+She will be swimming in the pool during the summer.|girl-swimming
+She will be eating her favorite ice cream today.|girl-eating-ice-cream
+We will be watching fireworks during the holidays.|fireworks
+The sun will be shining brightly in the sky.|sun-shining
+We will be celebrating Christmas with presents!|celebrating-christmas
+We will be skiing down the snowy slopes next winter.|skiing

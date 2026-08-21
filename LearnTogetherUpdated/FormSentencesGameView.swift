@@ -26,38 +26,38 @@ struct FormSentencesGameView: View {
 
     var body: some View {
         NavigationStack {
-            ZStack {
-                Image("sky-background")
-                    .resizable()
-                    .scaledToFill()
-                    .ignoresSafeArea()
-                    .frame(minWidth: 0, maxWidth: .infinity, minHeight: 0, maxHeight: .infinity)
+            GeometryReader { geometry in
+                ZStack {
+                    Image("sky-background")
+                        .resizable()
+                        .scaledToFill()
+                        .ignoresSafeArea()
+                        .frame(minWidth: 0, maxWidth: .infinity, minHeight: 0, maxHeight: .infinity)
 
-                VStack(spacing: 16) {
-                    topBar
+                    VStack(spacing: 12) {
+                        topBar
 
-                    if let imageName = currentQuestion?.imageName {
-                        Image(imageName)
-                            .resizable()
-                            .scaledToFit()
-                            .frame(maxHeight: 180)
+                        if let imageName = currentQuestion?.imageName {
+                            Image(imageName)
+                                .resizable()
+                                .scaledToFit()
+                                .background(Color.red.opacity(0.3))
+                                .frame(minHeight: 80, maxHeight: 90)
+                                .padding(.horizontal, 16)
+                                .accessibilityHidden(true)
+                        }
+
+                        targetArea
                             .padding(.horizontal, 16)
-                            .accessibilityHidden(true)
+
+                        bankArea
+                            .padding(.horizontal, 16)
+                            .padding(.bottom, 8)
+                        
+                        controls
+                            .frame(height: 44)
+                            .padding(.horizontal, 16)
                     }
-
-                    targetArea
-                        .padding(.horizontal, 16)
-                        .padding(.top, 8)
-
-                    Spacer(minLength: 12)
-
-                    bankArea
-                        .padding(.horizontal, 16)
-                        .padding(.bottom, 8)
-
-                    controls
-                        .padding(.horizontal, 16)
-                        .padding(.bottom, 16)
                 }
             }
             .navigationBarHidden(true)
@@ -124,7 +124,6 @@ struct FormSentencesGameView: View {
                 .clipShape(Capsule())
         }
         .padding(.horizontal, 16)
-        .padding(.top, 30)
     }
 
     private var targetArea: some View {
@@ -160,7 +159,7 @@ struct FormSentencesGameView: View {
                     .animation(.default, value: placed)
                 )
                 .modifier(Shake(animatableData: shake ? 1 : 0))
-                .frame(minHeight: chipHeight * 2, maxHeight: 180)
+                .frame(minHeight: 60, maxHeight: 110)
         }
     }
 
@@ -190,7 +189,7 @@ struct FormSentencesGameView: View {
                     ))
                     .animation(.default, value: bank)
                 )
-                .frame(minHeight: chipHeight * 2, maxHeight: 200)
+                .frame(minHeight: 60, maxHeight: 110)
         }
     }
 

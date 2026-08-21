@@ -1,12 +1,12 @@
-I am doing my homework.
-I am eating a big breakfast of toast and fruit.
-He is leaving work.
-The boy is growing up.
-We are investigating a crime.
-The baby is sleeping.
-The dog is chasing a ball in the yard.
-Mom is cooking soup for dinner tonight.
-The birds are singing happily in the trees.
-Dad is telling a bedtime story to me.
-The flowers are blooming in the garden.
-The rain is falling softly outside the window.
+I am doing my homework.|girl-doing-homework
+I am eating breakfast with toast and fruit.|boy-eating-breakfast
+He is leaving work.|leaving-work
+The boy is growing up.|boy-growing
+We are investigating a crime.|investigating-crime
+The baby is sleeping.|baby-sleeping
+The dog is chasing a ball in the yard.|dog-chasing-ball
+Mom is cooking soup for dinner tonight.|cooking-dinner
+The birds are singing happily in the trees.|birds-singing
+Dad is telling a bedtime story to me.|bedtime-story
+The flowers are blooming in the garden.|flowers-blooming
+The rain is falling softly outside the window.|raining

@@ -1,10 +1,10 @@
-I will go to school tomorrow.
-We will take the bus tomorrow.
-I will turn eight next year.
-I will visit the zoo tomorrow.
-We will have a picnic in the park.
-We will go swimming at the beach in the summer.
-I will play soccer with my friends after school.
-We will build a snowman in the winter.
-We will go camping in the mountains with our family.
-We will visit grandma and grandpa.
+I will go to school tomorrow.|going-to-school
+We will take the bus tomorrow.|bus-driver
+I will turn eight next year.|birthday
+I will visit the zoo tomorrow.|visiting-zoo
+We will have a picnic in the park.|having-picnic
+We will go swimming at the beach in the summer.|girl-swimming
+I will play soccer with my friends after school.|playing-soccer
+We will build a snowman in the winter.|building-snowman
+We will go camping in the mountains with our family.|camping
+We will visit grandma and grandpa.|visiting-grandparents

@@ -1,10 +1,10 @@
-I have graduated high school.
-She has watched several movies this week.
-We have played volleyball outside.
-The dog has eaten his food.
-They have washed the dishes.
-The caterpillar has turned into a butterfly.
-He has read a book about space.
-She has drawn a picture of a flower.
-I have finished my homework.
-The tree has grown in our backyard.
+I have graduated high school.|graduating
+She has watched several movies this week.|watching-movies
+We have played volleyball outside.|playing-volleyball
+The dog has eaten the pet food.|dog-and-food
+They have washed the dishes.|washing-dishes
+The caterpillar has turned into a butterfly.|caterpillar-butterfly
+He has read a book about space.|boy-reading-about-space
+She has drawn a pretty picture of a flower.|girl-drawing-flower
+I have finished my homework.|boy-finishing-homework
+The tree has grown in our backyard.|growing-tree
