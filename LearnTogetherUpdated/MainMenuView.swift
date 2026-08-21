@@ -72,7 +72,7 @@ struct MainMenuView: View {
                     Spacer()
                 }
                 .padding(.horizontal, 8)
-                .padding(.bottom, 8)
+                .padding(.bottom, 30)
             }
         }
         .sheet(isPresented: $showSettings) {

@@ -51,6 +51,7 @@ struct SecondMenuView: View {
                     MenuOption(icon: "person.2.wave.2.fill", title: "Learn tenses & sentences") {
                         // TODO: Navigate to Learn Tenses game
                     }
+                    
                 }
                 .padding(.bottom, 140)
 
@@ -100,7 +101,7 @@ private struct MenuOption: View {
             Text(title)
                 .font(.system(size: 22, weight: .semibold, design: .rounded))
                 .foregroundStyle(Color.white.opacity(0.95))
-                .shadow(color: Color.black.opacity(0.25), radius: 4, x: 0, y: 2)
+                .shadow(color: .black.opacity(0.8), radius: 4, x: 0, y: 2)
                 .multilineTextAlignment(.center)
                 .frame(maxWidth: 220)
         }

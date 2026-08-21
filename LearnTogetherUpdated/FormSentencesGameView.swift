@@ -96,24 +96,6 @@ struct FormSentencesGameView: View {
         }
     }
 
-    /*
-    // Fallback image mapping based on some words as a heuristic
-    private var currentModeImageName: String? {
-        guard let q = currentQuestion else { return nil }
-        let s = q.targetSentence.lowercased()
-        if s.contains("firefighter") { return "firefighter" }
-        if s.contains("shower") { return "girl-showering" }
-        if s.contains("photograph") { return "taking-photos" }
-        if s.contains("bus") { return "bus-driver" }
-        if s.contains("hike") { return "hiking" }
-        if s.contains("apple") { return "boy-with-apple" }
-        if s.contains("quiz") { return "taking-a-quiz" }
-        if s.contains("computer") { return "girl-on-computer" }
-        if s.contains("cashier") { return "cashier-and-a-line" }
-        return nil
-    }
-     */
-
     private var topBar: some View {
         HStack {
             Button {
@@ -131,7 +113,7 @@ struct FormSentencesGameView: View {
             Text("Form the sentence")
                 .font(.system(size: 20, weight: .semibold, design: .rounded))
                 .foregroundStyle(.white)
-                .shadow(color: .black.opacity(0.3), radius: 4, x: 0, y: 2)
+                .shadow(color: .black.opacity(0.8), radius: 4, x: 0, y: 2)
             Spacer()
             Text("\(currentIndex + 1)/\(questions.count)")
                 .font(.system(size: 16, weight: .semibold, design: .rounded))
@@ -142,7 +124,7 @@ struct FormSentencesGameView: View {
                 .clipShape(Capsule())
         }
         .padding(.horizontal, 16)
-        .padding(.top, 8)
+        .padding(.top, 30)
     }
 
     private var targetArea: some View {
